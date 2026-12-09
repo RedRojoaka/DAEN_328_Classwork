@@ -1,6 +1,6 @@
 # Created by venv; see https://docs.python.org/3/library/venv.html
 # Make sure your paths look like this in the root file:
-Assignments/daen328_env/
+daen328_env/
 Assignments/Assignment_0/
 Assignments/Assignment_1/data/
 __pycache__/
@@ -12,3 +12,4 @@ __pycache__/
 bigquery-key.json
 *-service-account*.json
 *.db
+Assignments/Assignment_3/data/
